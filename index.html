@@ -3,63 +3,46 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The Wedding Of Arif & Maya</title>
+<title>Arif & Mayasari</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{background:#fdf8ee;color:#3a2e22;font-family:Georgia,serif;text-align:center;background-image:radial-gradient(circle at 50% 50%,rgba(139,90,43,.07) 0 9px,transparent 10px);background-size:48px 48px}
-.section{padding:22px 10px;max-width:100%}
-.cover{height:100vh;background:url('foto1.jpg') center/cover;position:relative;display:flex;flex-direction:column;justify-content:center;color:white;overflow:hidden}
+.section{padding:22px 10px}
+.cover{height:100vh;background:url('foto1.jpg') center/cover;position:relative;display:flex;flex-direction:column;justify-content:center;color:white}
 .cover::before{content:'';position:absolute;inset:0;background:rgba(0,0,0,.5)}
 .cover>*{position:relative;z-index:1;animation:naik 1.2s ease both}
 @keyframes naik{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
-.cover h1{font-size:48px;line-height:1.1;animation:kilau 3s infinite}
+.cover h1{font-size:42px;line-height:1.1;animation:kilau 3s infinite}
 @keyframes kilau{0%,100%{text-shadow:0 0 0 gold}50%{text-shadow:0 0 22px gold}}
 .btn{background:#c9a86a;color:#fff;border:none;padding:13px 24px;border-radius:30px;font-size:16px;margin-top:12px}
-.card{background:#fffdf8;padding:18px;border:1px solid rgba(176,141,74,.6);border-radius:14px;margin:14px 0;animation:naik 1s ease both}
+.card{background:#fffdf8;padding:18px;border:1px solid rgba(176,141,74,.6);border-radius:14px;margin:14px 0}
 .card img{width:100%;border-radius:12px;margin:8px 0}
-.gold{color:#c9a86a}
-.nama{font-size:30px;margin:8px 0}
-.ortu{font-size:14px;color:#777}
+.gold{color:#c9a86a}.nama{font-size:28px;margin:8px 0}.ortu{font-size:14px;color:#666}
 .count{display:flex;justify-content:center;gap:8px;margin:12px 0}
 .count div{background:#3a2e22;color:#fff;padding:12px 10px;border-radius:10px;min-width:62px}
-.count b{font-size:22px;display:block}
-.count span{font-size:11px}
+.count b{font-size:22px;display:block}.count span{font-size:11px}
 .galeri{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .galeri img{width:100%;height:150px;object-fit:cover;border-radius:10px;border:1px solid #c9a86a}
-input,textarea,select{width:100%;padding:12px;margin:6px 0;border:1px solid #ddd;border-radius:8px;font-size:14px}
+input,textarea,select{width:100%;padding:12px;margin:6px 0;border:1px solid #ddd;border-radius:8px}
 .rekening{background:#3a2e22;color:#fff;padding:18px;border-radius:12px;margin:10px 0}
 .rekening b{font-size:20px;letter-spacing:1px}
-h2{font-size:28px;margin:10px 0}
-.footer{padding:30px 15px;background:#3a2e22;color:#fff}
-.musik{position:fixed;bottom:15px;right:15px;background:#c9a86a;color:#fff;border:none;width:45px;height:45px;border-radius:50%;font-size:18px;
-       </style>
+h2{font-size:28px;margin:10px 0}.footer{padding:30px 15px;background:#3a2e22;color:#fff}
+</style>
 </head>
 <body>
-<div class="cover">
-<p>The Wedding Of</p>
-<h1>Arif<br>&<br>Maya</h1>
-<p>Minggu, 28 Desember 2025</p>
-<p>Karanganyar, Jawa Tengah</p>
-<button class="btn" onclick="document.getElementById('mempelai').scrollIntoView({behavior:'smooth'})">Buka Undangan</button>
-</div>
-<div class="section" id="mempelai">
-<p class="gold">Assalamualaikum Wr. Wb.</p>
-<p>Dengan memohon rahmat Allah SWT, kami bermaksud menyempurnakan separuh agama kami.</p>
-<h2>Mempelai</h2>
-<div class="card"><img src="foto2.jpg"><p class="nama">Arif Setiawan</p><p class="ortu">Putra Bapak ... & Ibu ...<br>Karanganyar</p></div>
-<div class="card"><img src="foto3.jpg"><p class="nama">Mayasari</p><p class="ortu">Putri Bapak ... & Ibu ...<br>Karanganyar</p></div>
-</div>
-<div class="section"><h2 class="gold">Save The Date</h2><h2>Menuju Hari Bahagia</h2><div class="count"><div><b id="d">00</b><span>Hari</span></div><div><b id="h">00</b><span>Jam</span></div><div><b id="m">00</b><span>Menit</span></div><div><b id="s">00</b><span>Detik</span></div></div></div>
-<div class="section" id="acara"><h2>Akad Nikah</h2><p>Minggu, 28 Desember 2025<br>08.00 - 10.00 WIB<br>Balai Desa, Karanganyar</p><div class="card"><h2>Resepsi</h2><p>Minggu, 28 Desember 2025<br>10.00 WIB - Selesai<br>Balai Desa, Karanganyar</p><a href="https://maps.google.com/?q=Karanganyar" target="_blank"><button class="btn">Lihat Lokasi</button></a></div></div>
+<div class="cover"><p>The Wedding Of</p><h1>Arif Rahman Hakim<br>&<br>Mayasari Dewi</h1><p>Sabtu, 9 Januari 2027</p><p>08.00 - 10.00 WIB</p><p>Kepada Yth Bapak/Ibu/Saudara/i</p><h2 id="tamu">Tamu Undangan</h2><button class="btn" onclick="document.getElementById('pembuka').scrollIntoView({behavior:'smooth'})">Buka Undangan</button></div>
+<div class="section" id="pembuka"><p>بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p><p>Dengan menyebut nama Allah Yang Maha Pengasih lagi Maha Penyayang</p><br><p>وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُمْ مِنْ أَنْفُسِكُمْ أَزْوَاجًا لِتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُمْ مَوَدَّةً وَرَحْمَةً</p><p><i>"Dan di antara tanda-tanda kebesaran-Nya ialah Dia menciptakan pasangan-pasangan untukmu agar kamu merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang." - QS. Ar-Rum: 21</i></p></div>
+<div class="section" id="mempelai"><p class="gold">Mempelai</p><div class="card"><img src="foto1.jpg"><p class="nama">Arif Rahman Hakim</p><p>Putra dari<br><b>Bapak Partukin & Ibu Siti Barokah</b></p><p class="ortu">📍 Dusun Kejabur RT 02 RW 05, Sidamulya, Kemranjen, Banyumas</p></div><div class="card"><img src="foto2.jpg"><p class="nama">Mayasari Dewi</p><p>Putri dari<br><b>Alm. Bapak Eko Mujianto & Ibu Prihatin</b></p><p class="ortu">📍 Kapuk Muara RT 05 RW 04, Penjaringan, Jakarta Utara</p></div></div>
+<div class="section"><h2 class="gold">Save The Date</h2><div class="count"><div><b id="d">00</b><span>Hari</span></div><div><b id="h">00</b><span>Jam</span></div><div><b id="m">00</b><span>Menit</span></div><div><b id="s">00</b><span>Detik</span></div></div></div>
+<div class="section" id="acara"><h2>Akad Nikah & Resepsi</h2><p><b>Sabtu, 9 Januari 2027</b><br>08.00 - 10.00 WIB<br><b>Jl. Kapuk Muara, Gg. Meong RT 05 RW 04, Penjaringan, Jakarta Utara</b></p><a href="https://www.google.com/maps/search/?api=1&query=Jl.+Kapuk+Muara+Gg.+Meong+RT+05+RW+04+Penjaringan+Jakarta+Utara" target="_blank"><button class="btn">📍 Lihat Google Maps</button></a></div>
 <div class="section"><h2>Galeri</h2><div class="galeri"><img src="foto1.jpg"><img src="foto2.jpg"><img src="foto3.jpg"><img src="foto4.jpg"><img src="foto5.jpg"><img src="foto6.jpg"></div></div>
-<div class="section"><h2>Love Story</h2><div class="card"><h3>Pertama Bertemu</h3><p>Takdir mempertemukan kami di Karanganyar...</p></div><div class="card"><h3>Lamaran</h3><p>Dengan bismillah, kami melangkah ke jenjang yang lebih serius...</p></div><div class="card"><h3>Menikah</h3><p>Dan kini, kami siap mengarungi bahtera rumah tangga...</p></div></div>
+<div class="section"><h2>Love Story</h2><div class="card"><h3>Pertama Bertemu</h3><p>Takdir mempertemukan kami...</p></div><div class="card"><h3>Lamaran</h3><p>Dengan bismillah, kami melangkah ke jenjang yang lebih serius...</p></div><div class="card"><h3>Menikah</h3><p>Dan kini, kami siap mengarungi bahtera rumah tangga...</p></div></div>
 <div class="section"><h2>RSVP & Ucapan</h2><div class="card"><input placeholder="Nama Kamu"><select><option>Hadir</option><option>Tidak Hadir</option></select><textarea placeholder="Tulis ucapan / doa..."></textarea><button class="btn">Kirim Ucapan</button></div></div>
-<div class="section"><h2>Wedding Gift</h2><p>Doa restu Anda adalah hadiah terindah, namun jika berkenan memberi tanda kasih:</p><div class="rekening"><p>BRI</p><b>1234 5678 9012</b><p>a.n Arif Setiawan</p></div><div class="rekening"><p>BCA</p><b>1234 5678 9012</b><p>a.n Mayasari</p></div></div>
-<div class="footer"><p>Merupakan suatu kehormatan bagi kami sekeluarga apabila Bapak / Ibu / Saudara/i berkenan hadir.</p><br><h2>Arif & Maya</h2><p>Karanganyar, 2025</p></div>
-<button class="musik" onclick="alert('Musik Jawa - Langgam')">♪</button>
+<div class="section"><h2>🎁 Wedding Gift</h2><p>Doa restu Anda adalah hadiah terindah, namun jika berkenan memberi tanda kasih:</p><div class="rekening"><p>BANK BCA</p><b>4070409891</b><p>a.n MAYASARI DEWI</p><button class="btn" onclick="navigator.clipboard.writeText('4070409891');alert('Nomor rekening disalin!')">Salin Nomor Rekening</button></div></div>
+<div class="footer"><p>Merupakan suatu kehormatan bagi kami apabila Bapak / Ibu / Saudara/i berkenan hadir.</p><br><p>بَارَكَ اللهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ</p><p><i>Barakallahu laka wa baraka alaika wa jama'a bainakuma fii khair</i></p><br><h2>Arif & Mayasari</h2></div>
 <script>
-var target=new Date("2025-12-28T08:00:00").getTime();
-setInterval(function(){var n=new Date().getTime();var j=target-n;if(j<0)j=0;document.getElementById("d").innerHTML=Math.floor(j/86400000);document.getElementById("h").innerHTML=Math.floor(j%86400000/3600000);document.getElementById("m").innerHTML=Math.floor(j%3600000/60000);document.getElementById("s").innerHTML=Math.floor(j%60000/1000)},1000);
+const p=new URLSearchParams(window.location.search);const to=p.get('to');if(to){document.getElementById('tamu').innerText=to}
+var target=new Date("2027-01-09T08:00:00+07:00").getTime();setInterval(function(){var n=new Date().getTime();var j=target-n;if(j<0)j=0;document.getElementById("d").innerHTML=Math.floor(j/86400000);document.getElementById("h").innerHTML=Math.floor(j%86400000/3600000);document.getElementById("m").innerHTML=Math.floor(j%3600000/60000);document.getElementById("s").innerHTML=Math.floor(j%60000/1000)},1000);
 </script>
 </body>
 </html>
